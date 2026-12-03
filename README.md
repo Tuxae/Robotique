@@ -12,6 +12,7 @@ https://github.com/LesKaribous
 https://howtomechatronics.com/projects/arduino-mecanum-wheels-robot/  
 https://git.poivron-robotique.fr/Keuronde/Meca2024/src/branch/master   
 https://mryslab.github.io/telemetrix/  
+[Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai) — ressources en anglais et en chinois sur la simulation et la commande de robots mobiles.
 
 
 
